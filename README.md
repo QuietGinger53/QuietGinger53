@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello world, I'm QuietGinger53 🌊
 
-<!--
-**QuietGinger53/QuietGinger53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Shipping things that work. Platform engineer.
 
-Here are some ideas to get you started:
+I'm a platform engineer. Probably reading docs. Writing from Switzerland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Native Hebrew, fluent German
+
+## Random fact
+
+- ⚡ My side projects have side projects.
+
+## A few things about me
+
+- 🔭 Currently building a small CLI tool
+- 📍 Based in Switzerland
+
+_Have a good one!_
